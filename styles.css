@@ -193,7 +193,7 @@ button { font: inherit; }
   background: linear-gradient(150deg, #292a30, #0b0c0f 44%, #222329);
   box-shadow: 0 45px 110px rgba(0, 0, 0, .58), inset 0 0 0 1px rgba(255, 255, 255, .03);
 }
-.phone img { width: 100%; border-radius: 36px; }
+.phone img { width: 100%; height: auto; aspect-ratio: 720 / 1558; object-fit: cover; border-radius: 36px; }
 .phone-hero { width: 300px; transform: rotate(3.5deg); }
 .phone-hero::after {
   content: "";

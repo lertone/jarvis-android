@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#08090b">
-  <meta name="description" content="Jarvis Android AI 助手：内置 SenseVoice 离线语音、无障碍与 Shizuku 自动化、视觉定位、自动经验记忆。下载 Jarvis 2.0.4 APK。">
+  <meta name="description" content="Jarvis Android AI 助手：按需下载 SenseVoice 离线语音模型、无障碍与 Shizuku 自动化、视觉定位、自动经验记忆。下载 Jarvis 2.0.5 APK。">
   <title>Jarvis — Android 上的执行型 AI 助手</title>
   <link rel="icon" href="assets/jarvis.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
@@ -24,7 +24,7 @@
       <a href="#interface">界面</a>
       <a href="#download">下载</a>
     </nav>
-    <a class="header-download" href="https://github.com/lertone/jarvis-android/releases/download/v2.0.4/Jarvis-2.0.4.apk">获取 APK <span aria-hidden="true">↗</span></a>
+    <a class="header-download" href="download/Jarvis-2.0.5.apk">获取 APK <span aria-hidden="true">↗</span></a>
   </header>
 
   <main>
@@ -34,9 +34,9 @@
         <h1 id="hero-title">让手机<br><span>真正听懂你。</span></h1>
         <p class="hero-lede">Jarvis 是驻留在 Android 上的执行型 AI 助手。它理解你的目标，观察屏幕，调用系统能力，并把任务一条龙做完。</p>
         <div class="hero-actions">
-          <a class="button button-primary" href="https://github.com/lertone/jarvis-android/releases/download/v2.0.4/Jarvis-2.0.4.apk">
+          <a class="button button-primary" href="download/Jarvis-2.0.5.apk">
             <span>下载 Jarvis</span>
-            <small>v2.0.4 · 345 MB</small>
+            <small>v2.0.5 · 36 MB</small>
           </a>
           <a class="button button-ghost" href="#interface">查看界面</a>
         </div>
@@ -73,7 +73,7 @@
           </div>
           <span class="feature-index">01</span>
           <h3>离线语音</h3>
-          <p>内置 SenseVoiceSmall int8。语音命令和输入框听写完全本地运行，不经过云端 ASR。</p>
+          <p>SenseVoiceSmall int8 模型按需下载。下载后语音命令和输入框听写完全本地运行，不经过云端 ASR。</p>
         </article>
         <article class="feature-card reveal">
           <div class="feature-icon">
@@ -133,21 +133,21 @@
         <h2 id="download-title">把 Jarvis<br>装进你的手机。</h2>
         <p class="download-copy">安装后配置你的模型 API，再按提示开启麦克风、无障碍和悬浮窗权限，即可开始使用。</p>
         <div class="download-meta">
-          <div><span>版本</span><strong>2.0.4</strong></div>
-          <div><span>安装包</span><strong>345 MB</strong></div>
+          <div><span>版本</span><strong>2.0.5</strong></div>
+          <div><span>安装包</span><strong>36 MB</strong></div>
           <div><span>架构</span><strong>arm64-v8a</strong></div>
           <div><span>系统</span><strong>Android 9+</strong></div>
         </div>
-        <a class="button button-primary download-button" href="https://github.com/lertone/jarvis-android/releases/download/v2.0.4/Jarvis-2.0.4.apk">
-          <span>下载 Jarvis-2.0.4.apk</span>
+        <a class="button button-primary download-button" href="download/Jarvis-2.0.5.apk">
+          <span>下载 Jarvis-2.0.5.apk</span>
           <span aria-hidden="true">↓</span>
         </a>
         <div class="checksum">
           <span>SHA-256</span>
-          <code id="sha-value">6c489df1300a9a984f48eca9dd4490ba6d76137ae3e89182986d30f808573421</code>
+          <code id="sha-value">965e4409ab8f48c2e8e2702cfc4c17822fe07b11799786619ca2ec8462ae8641</code>
           <button type="button" id="copy-sha" aria-label="复制 SHA-256 校验值">复制</button>
         </div>
-        <a class="release-link" href="https://github.com/lertone/jarvis-android/releases/tag/v2.0.4">查看 GitHub Release 与更新说明 <span aria-hidden="true">↗</span></a>
+        <a class="release-link" href="https://github.com/lertone/jarvis-android/releases">查看 GitHub Release 与更新说明 <span aria-hidden="true">↗</span></a>
       </div>
 
       <aside class="install-notes reveal" aria-labelledby="install-title">
@@ -156,11 +156,11 @@
           <li><span>01</span><div><strong>下载并安装</strong><p>Android 安装未知来源应用时，按系统提示允许浏览器或文件管理器安装。</p></div></li>
           <li><span>02</span><div><strong>授予权限</strong><p>首次启动依次开启麦克风、通知和悬浮窗；无障碍请到系统设置手动开启。</p></div></li>
           <li><span>03</span><div><strong>启动 Shizuku</strong><p>需要电脑运行随包的 start-shizuku.bat；手机重启后通常要重新启动一次。</p></div></li>
-          <li><span>04</span><div><strong>配置模型</strong><p>上滑进入模型页，填入 Base URL、API Key 和模型名。视觉会直接复用当前主模型。</p></div></li>
+          <li><span>04</span><div><strong>配置并下载模型</strong><p>上滑进入模型页，填入 Base URL、API Key 和模型名；在“本地语音模型”中点击下载安装 SenseVoice 与 Vosk，完成后自动启用。</p></div></li>
         </ol>
         <div class="privacy-card">
           <strong>本地优先</strong>
-          <p>语音识别完全离线；对话和视觉仍使用你在 App 内配置的模型 API。APK 已内置量化语音模型。</p>
+          <p>语音模型不在 APK 内，首次使用前在设置中点击下载；下载后识别完全离线。对话和视觉仍使用你配置的模型 API。</p>
         </div>
       </aside>
     </section>
