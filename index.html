@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08090b">
+  <meta name="description" content="Jarvis Android AI 助手：内置 SenseVoice 离线语音、无障碍与 Shizuku 自动化、视觉定位、自动经验记忆。下载 Jarvis 2.0.4 APK。">
+  <title>Jarvis — Android 上的执行型 AI 助手</title>
+  <link rel="icon" href="assets/jarvis.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <div class="ambient" aria-hidden="true"></div>
+  <div class="grid-texture" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Jarvis 首页">
+      <img src="assets/jarvis.svg" alt="" width="38" height="38">
+      <span>JARVIS</span>
+    </a>
+    <nav class="site-nav" aria-label="页面导航">
+      <a href="#features">能力</a>
+      <a href="#interface">界面</a>
+      <a href="#download">下载</a>
+    </nav>
+    <a class="header-download" href="https://github.com/lertone/jarvis-android/releases/download/v2.0.4/Jarvis-2.0.4.apk">获取 APK <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero section-shell" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> ANDROID AI AGENT</div>
+        <h1 id="hero-title">让手机<br><span>真正听懂你。</span></h1>
+        <p class="hero-lede">Jarvis 是驻留在 Android 上的执行型 AI 助手。它理解你的目标，观察屏幕，调用系统能力，并把任务一条龙做完。</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="https://github.com/lertone/jarvis-android/releases/download/v2.0.4/Jarvis-2.0.4.apk">
+            <span>下载 Jarvis</span>
+            <small>v2.0.4 · 345 MB</small>
+          </a>
+          <a class="button button-ghost" href="#interface">查看界面</a>
+        </div>
+        <div class="hero-meta" aria-label="版本信息">
+          <span>Android 9+</span>
+          <span>arm64-v8a</span>
+          <span>本地语音</span>
+          <span>无需 Root</span>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="phone phone-hero">
+          <img src="assets/home.webp" alt="Jarvis 红黑双瞳主界面" width="720" height="1558">
+        </div>
+        <div class="floating-status">
+          <span class="status-orbit"><i></i></span>
+          <div><strong>JARVIS</strong><span>正在执行你的任务</span></div>
+        </div>
+        <div class="hero-caption">VOICE FIRST · ACTION READY</div>
+      </div>
+    </section>
+
+    <section class="features section-shell" id="features" aria-labelledby="features-title">
+      <div class="section-heading reveal">
+        <span class="section-kicker">CAPABILITIES</span>
+        <h2 id="features-title">不只是聊天，<br>而是真正动手。</h2>
+        <p>语音、视觉、系统权限和记忆在同一个执行循环里协同工作。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card reveal">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3M9 21h6"/></svg>
+          </div>
+          <span class="feature-index">01</span>
+          <h3>离线语音</h3>
+          <p>内置 SenseVoiceSmall int8。语音命令和输入框听写完全本地运行，不经过云端 ASR。</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 8 4.5-8 4.5-8-4.5L12 3Z"/><path d="m4 12 8 4.5 8-4.5M4 16.5 12 21l8-4.5"/></svg>
+          </div>
+          <span class="feature-index">02</span>
+          <h3>整机自动化</h3>
+          <p>无障碍树优先，空节点时自动切换主模型视觉定位；配合 Shizuku 执行点击、滑动和输入。</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5a3 3 0 0 0-3-3H5v18h4a3 3 0 0 1 3 3V5Z"/><path d="M12 5a3 3 0 0 1 3-3h4v18h-4a3 3 0 0 0-3 3V5Z"/></svg>
+          </div>
+          <span class="feature-index">03</span>
+          <h3>自动经验记忆</h3>
+          <p>成功完成的任务会自动记录工具步骤；下次同类任务直接复用已验证路径，少探索、少消耗。</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M7 10h10M7 14h6"/></svg>
+          </div>
+          <span class="feature-index">04</span>
+          <h3>屏上操作字幕</h3>
+          <p>AI 接手屏幕时显示“正在打开微信、点击、输入、发消息”等渐显渐失小字，过程清晰可见。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="interface section-shell" id="interface" aria-labelledby="interface-title">
+      <div class="interface-heading reveal">
+        <span class="section-kicker">INTERFACE</span>
+        <h2 id="interface-title">一个 Logo，<br>四个方向。</h2>
+        <p>下滑对话，上滑模型与语音，左滑权限，右滑执行、人格与数据。主界面只保留那双红瞳。</p>
+      </div>
+      <div class="phone-gallery">
+        <figure class="phone gallery-phone gallery-left reveal">
+          <img src="assets/home.webp" alt="Jarvis 单 Logo 主界面" width="720" height="1558" loading="lazy">
+          <figcaption><span>01</span> 主界面</figcaption>
+        </figure>
+        <figure class="phone gallery-phone gallery-center reveal">
+          <img src="assets/chat.webp" alt="Jarvis 对话界面" width="720" height="1558" loading="lazy">
+          <figcaption><span>02</span> 对话</figcaption>
+        </figure>
+        <figure class="phone gallery-phone gallery-right reveal">
+          <img src="assets/control.webp" alt="Jarvis 执行轮数与数据界面" width="720" height="1558" loading="lazy">
+          <figcaption><span>03</span> 执行与数据</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="download section-shell" id="download" aria-labelledby="download-title">
+      <div class="download-panel reveal">
+        <div class="download-topline">
+          <span class="section-kicker">DOWNLOAD</span>
+          <span class="version-pill">最新版本</span>
+        </div>
+        <h2 id="download-title">把 Jarvis<br>装进你的手机。</h2>
+        <p class="download-copy">安装后配置你的模型 API，再按提示开启麦克风、无障碍和悬浮窗权限，即可开始使用。</p>
+        <div class="download-meta">
+          <div><span>版本</span><strong>2.0.4</strong></div>
+          <div><span>安装包</span><strong>345 MB</strong></div>
+          <div><span>架构</span><strong>arm64-v8a</strong></div>
+          <div><span>系统</span><strong>Android 9+</strong></div>
+        </div>
+        <a class="button button-primary download-button" href="https://github.com/lertone/jarvis-android/releases/download/v2.0.4/Jarvis-2.0.4.apk">
+          <span>下载 Jarvis-2.0.4.apk</span>
+          <span aria-hidden="true">↓</span>
+        </a>
+        <div class="checksum">
+          <span>SHA-256</span>
+          <code id="sha-value">6c489df1300a9a984f48eca9dd4490ba6d76137ae3e89182986d30f808573421</code>
+          <button type="button" id="copy-sha" aria-label="复制 SHA-256 校验值">复制</button>
+        </div>
+        <a class="release-link" href="https://github.com/lertone/jarvis-android/releases/tag/v2.0.4">查看 GitHub Release 与更新说明 <span aria-hidden="true">↗</span></a>
+      </div>
+
+      <aside class="install-notes reveal" aria-labelledby="install-title">
+        <h3 id="install-title">安装说明</h3>
+        <ol>
+          <li><span>01</span><div><strong>下载并安装</strong><p>Android 安装未知来源应用时，按系统提示允许浏览器或文件管理器安装。</p></div></li>
+          <li><span>02</span><div><strong>授予权限</strong><p>首次启动依次开启麦克风、通知和悬浮窗；无障碍请到系统设置手动开启。</p></div></li>
+          <li><span>03</span><div><strong>启动 Shizuku</strong><p>需要电脑运行随包的 start-shizuku.bat；手机重启后通常要重新启动一次。</p></div></li>
+          <li><span>04</span><div><strong>配置模型</strong><p>上滑进入模型页，填入 Base URL、API Key 和模型名。视觉会直接复用当前主模型。</p></div></li>
+        </ol>
+        <div class="privacy-card">
+          <strong>本地优先</strong>
+          <p>语音识别完全离线；对话和视觉仍使用你在 App 内配置的模型 API。APK 已内置量化语音模型。</p>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer section-shell">
+    <a class="brand" href="#top"><img src="assets/jarvis.svg" alt="" width="30" height="30"><span>JARVIS</span></a>
+    <p>Android 上的执行型 AI 助手</p>
+    <a href="https://github.com/lertone/jarvis-android/releases">Release Archive ↗</a>
+  </footer>
+</body>
+</html>
